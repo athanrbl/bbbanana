@@ -1,0 +1,29 @@
+{
+  "criteria": {
+    "got_banana": {
+      "conditions": {
+        "items": [
+          {
+            "items": "bbbanana:banana"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+    "description": "Trade with a Piglin for the ultimate commodity",
+    "icon": {
+      "count": 1,
+      "id": "bbbanana:banana"
+    },
+    "title": "Banana Inflation"
+  },
+  "requirements": [
+    [
+      "got_banana"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

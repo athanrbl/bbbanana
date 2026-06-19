@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "bbbanana:banana",
+  "result": {
+    "id": "bbbanana:banana_shake",
+    "count": 1
+  }
+}
